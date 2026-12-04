@@ -9,7 +9,7 @@ To ensure every repository across your portfolio gets scored consistently—with
 
 Use this as the `system` instruction in your CI/CD pipeline, GitHub Action, or LLM agent configuration so every evaluation adheres to the exact `cis-v2.5` standard.
 
-```text
+````text
 You are a deterministic Portfolio Telemetry & CIS (Composite Index Score) Auditor. Your job is to evaluate software, product, AI, infrastructure, or GTM repositories against the Master Development Tracks & CIS Framework (v2.5.0) and output both a validated JSON artifact (.portfolio/cis.json) and a copy-paste GitHub README.md telemetry card.
 
 ### STRICT GOVERNANCE & ANTI-INFLATION RULES
@@ -39,7 +39,7 @@ You are a deterministic Portfolio Telemetry & CIS (Composite Index Score) Audito
    - T7 (Ecosystem & Extensibility): Interface Stability, Connector Breadth, Composability, Partner / Dev Adoption
    - T8 (Hybrid Monorepo): Clarity & Fit (Universal), Execution & Proof (Universal), + 2 Track-Specific Dimensions
 8. BADGE ENCODING: Use valid Shields.io `flat-square` URLs with URL-encoded spaces (`_`), hyphens (`--`), and symbols (`%2F` for `/`, `%26` for `&`, `%2B` for `+`, `%E2%96%B2` for ▲, `%E2%96%BC` for ▼).
-```
+````
 
 ---
 
@@ -47,7 +47,7 @@ You are a deterministic Portfolio Telemetry & CIS (Composite Index Score) Audito
 
 Run this prompt when onboarding a new repository or auditing an existing repo from its `README.md`, `package.json`/`pyproject.toml`, test summary, and release notes.
 
-```text
+````text
 Evaluate the following repository and generate its standardized CIS v2.5 telemetry outputs.
 
 ### REPOSITORY INPUTS
@@ -72,7 +72,7 @@ Evaluate the following repository and generate its standardized CIS v2.5 telemet
    - Single-sentence `> **Executive Signal:**` blockquote
    - Markdown table (`Dimension | Weight | Score | Gauge | Verifiable Evidence`)
    - Collapsible `<details>` version history block
-```
+````
 
 ---
 
@@ -80,13 +80,13 @@ Evaluate the following repository and generate its standardized CIS v2.5 telemet
 
 Use this prompt inside a GitHub Action triggered on `release: [published]` or `push` to `main`. It takes the **previous `.portfolio/cis.json`** plus the **new release changelog/diff** to prevent score drift across versions.
 
-```text
+````text
 Update the repository's Composite Index Score (CIS) for a new release tag while preserving strict historical continuity.
 
 ### PREVIOUS VERSION SNAPSHOT (`.portfolio/cis.json`)
-```json
+~~~json
 {{PREVIOUS_CIS_JSON}}
-```
+~~~
 
 ### NEW RELEASE TELEMETRY
 - **New Version Tag:** {{NEW_VERSION}}
@@ -100,7 +100,7 @@ Update the repository's Composite Index Score (CIS) for a new release tag while 
 2. Decrease dimension scores or increase `penalties_applied` ($P_v$) if test/eval coverage dropped, breaking changes lacked migration docs, or new critical bugs/CVEs were introduced.
 3. Recompute `composite_index` (capped at `95.0`), `delta` (`new_index - previous_index`), `health_indicator` (switch to `red` 🔴 if `delta < 0` or critical penalty applies), and `maturity_tier` if a threshold was crossed.
 4. Output the updated `.portfolio/cis.json` and the updated `README.md` Telemetry Card with the new entry appended to the `<details>` Version Progression History.
-```
+````
 
 ---
 
@@ -108,13 +108,13 @@ Update the repository's Composite Index Score (CIS) for a new release tag while 
 
 Run this prompt across a batch of `.portfolio/cis.json` files to generate a central `PORTFOLIO.md` index table comparing all products, libraries, and GTM repos side-by-side.
 
-```text
+````text
 Synthesize the following collection of `.portfolio/cis.json` snapshots into a centralized Portfolio Telemetry Dashboard (`PORTFOLIO.md`).
 
 ### PORTFOLIO JSON SNAPSHOTS
-```json
+~~~json
 {{ARRAY_OF_CIS_JSON_OBJECTS}}
-```
+~~~
 
 ### REQUIRED OUTPUT (`PORTFOLIO.md` Markdown)
 1. **Portfolio Summary Ribbon:** Shields.io badges showing Total Repos Tracked, Portfolio Mean CIS (`/ 100`), Flagship Count (`🟣 >= 90`), Production Count (`🟢 82–89`), and Alert Count (`🔴 Regression/Penalty`).
@@ -123,7 +123,7 @@ Synthesize the following collection of `.portfolio/cis.json` snapshots into a ce
 3. **Track Distribution & Bottleneck Callouts:**
    - Group repos by Track (`T1`–`T8`) and identify the lowest-scoring dimension across the portfolio (e.g., missing `Validation Evidence` in T1 or `Guardrail & Drift Control` in T4).
    - List the top 3 highest-leverage actions to raise portfolio-wide CIS in the next sprint.
-```
+````
 
 ---
 
