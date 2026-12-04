@@ -41,7 +41,6 @@ Copy and paste the matching table block directly into the top of any repository'
 
 ### Track 1: Idea & Concept Development — Copy-Paste `README.md` Block
 
-```markdown
 ### Portfolio CIS (`v0.3.0` · Track: `Idea & Concept Development`)
 **Composite Index:** `72.4 / 100` *(cap 95 · `+11.4` vs `v0.2.0`)* · **Tags:** `Exploratory`, `Validated-Concept`
 > **Summary:** Throwaway Rust spike proving sub-2ms merge latency on 50k offline records across simulated packet loss.
@@ -53,13 +52,10 @@ Copy and paste the matching table block directly into the top of any repository'
 | **Feasibility Signal** | `74 / 95` | Working throwaway spike benchmarked at `<2ms` merge p95 |
 | **Validation Evidence** | `60 / 95` | Validated across 6 external design-partner architecture reviews |
 
-```
-
 ---
 
 ### Track 2: Product Development (Problem–Solution & UX) — Copy-Paste `README.md` Block
 
-```markdown
 ### Portfolio CIS (`v1.2.0` · Track: `Product Development`)
 **Composite Index:** `83.6 / 100` *(cap 95 · `+12.1` vs `v0.7.0`)* · **Tags:** `User-Validated`, `Cutting-Edge`
 > **Summary:** General-availability multi-currency invoice reconciliation app with rule-based auto-matching and accountant portals.
@@ -71,13 +67,10 @@ Copy and paste the matching table block directly into the top of any repository'
 | **UX & Friction** | `84 / 95` | Zero-config bank OAuth; median onboarding reduced to 90 seconds |
 | **Iteration Velocity** | `80 / 95` | 10-day release cadence with `<24h` triage on user-reported friction |
 
-```
-
 ---
 
 ### Track 3: Code & Engineering Development — Copy-Paste `README.md` Block
 
-```markdown
 ### Portfolio CIS (`v2.4.0` · Track: `Code & Engineering Development`)
 **Composite Index:** `87.2 / 100` *(cap 95 · `+8.8` vs `v1.1.0`)* · **Tags:** `Standard`, `Battle-Tested`, `Zero-Dependency`
 > **Summary:** High-throughput JIT-compiled schema validation library with constant-memory streaming mode and strict SemVer guarantees.
@@ -89,13 +82,10 @@ Copy and paste the matching table block directly into the top of any repository'
 | **Differentiation** | `81 / 95` | Zero dependencies, `<3kB` gzipped footprint, 4.2x faster than reflection |
 | **Practical Utility** | `89 / 95` | Single-command install, 8 runnable recipes, automated migration codemods |
 
-```
-
 ---
 
 ### Track 4: AI, Data & Agentic Systems — Copy-Paste `README.md` Block
 
-```markdown
 ### Portfolio CIS (`v1.6.0` · Track: `AI, Data & Agentic Systems`)
 **Composite Index:** `84.8 / 100` *(cap 95 · `+7.9` vs `v1.0.0`)* · **Tags:** `Guardrailed`, `Benchmarked`, `Deterministic`
 > **Summary:** Hybrid small-model router and citation-verifier RAG pipeline delivering sub-second enterprise knowledge triage.
@@ -107,13 +97,10 @@ Copy and paste the matching table block directly into the top of any repository'
 | **Latency & Cost Efficiency** | `86 / 95` | 890ms p95 latency; semantic caching cuts token spend by 42% |
 | **Guardrail & Drift Control** | `81 / 95` | Automated citation verifier, PII redaction, and weekly eval drift gates |
 
-```
-
 ---
 
 ### Track 5: Product Marketing & Sales Enablement — Copy-Paste `README.md` Block
 
-```markdown
 ### Portfolio CIS (`v1.4.0` · Track: `Product Marketing & Sales Enablement`)
 **Composite Index:** `83.5 / 100` *(cap 95 · `+8.7` vs `v1.0.0`)* · **Tags:** `Sales-Enabled`, `Launch-Ready`, `Field-Tested`
 > **Summary:** Full GTM launch kit featuring persona battlecards, interactive ROI calculator, security pack, and 15-minute guided POC repo.
@@ -125,13 +112,10 @@ Copy and paste the matching table block directly into the top of any repository'
 | **Proof & Trust Depth** | `81 / 95` | 4 quantified ROI case studies, SOC2 brief, and reproducible benchmarks |
 | **Conversion Readiness** | `84 / 95` | Zero-signup interactive sandbox + 15-minute self-serve POC template |
 
-```
-
 ---
 
 ### Track 6: Platform, Infra & DevOps — Copy-Paste `README.md` Block
 
-```markdown
 ### Portfolio CIS (`v2.0.0` · Track: `Platform, Infra & DevOps`)
 **Composite Index:** `87.8 / 100` *(cap 95 · `+8.3` vs `v1.3.0`)* · **Tags:** `Enterprise-Ready`, `Hardened`, `Zero-Touch`
 > **Summary:** Zero-trust GitOps infrastructure blueprint with automated canary rollbacks, OPA policy gates, and chaos-tested DR drills.
@@ -143,13 +127,10 @@ Copy and paste the matching table block directly into the top of any repository'
 | **Security & Compliance** | `88 / 95` | CIS benchmark enforcement, OPA policy gates, SBOM signing, keyless OIDC |
 | **Portability** | `84 / 95` | Cloud-agnostic OpenTofu/Helm modules verified on AWS, GCP, and local Kind |
 
-```
-
 ---
 
 ### Track 7: Ecosystem, Integrations & Extensibility — Copy-Paste `README.md` Block
 
-```markdown
 ### Portfolio CIS (`v2.0.0` · Track: `Ecosystem, Integrations & Extensibility`)
 **Composite Index:** `85.6 / 100` *(cap 95 · `+8.5` vs `v1.2.0`)* · **Tags:** `Spec-Compliant`, `Interoperable`, `Plugin-Ready`
 > **Summary:** CloudEvents- and OpenTelemetry-compatible integration runtime with sandboxed plugins, 35+ adapters, and CLI generator.
@@ -161,13 +142,10 @@ Copy and paste the matching table block directly into the top of any repository'
 | **Composability** | `86 / 95` | Declarative YAML pipeline chaining + hot-reloadable permission-isolated plugins |
 | **Partner / Dev Adoption** | `81 / 95` | 28+ active community packages and official partner certification program live |
 
-```
-
 ---
 
 ### Track 8: Portfolio-Wide Hybrid Rule (Multi-Purpose Repos) — Copy-Paste `README.md` Block
 
-```markdown
 ### Portfolio CIS (`v1.8.0` · Track: `Hybrid · Code + Infra + GTM`)
 **Composite Index:** `85.9 / 100` *(cap 95 · `+7.7` vs `v1.1.0`)* · **Tags:** `Full-Lifecycle`, `Standard`, `Portfolio-Flagship`
 > **Summary:** End-to-end product monorepo unifying the core runtime engine, multi-region IaC deployment stack, and self-serve buyer sandbox.
@@ -178,5 +156,3 @@ Copy and paste the matching table block directly into the top of any repository'
 | **Execution & Proof** *(Universal)* | `87 / 95` | 92% critical-path test coverage, audited security posture, 6 ROI case studies |
 | **Reliability & Resilience** *(Infra)* | `85 / 95` | Multi-region active-active IaC blueprints with automated health-check rollback |
 | **Proof & Trust Depth** *(GTM)* | `84 / 95` | Public SLA commitments, third-party benchmarks, and 15-minute self-serve POC |
-
-```
